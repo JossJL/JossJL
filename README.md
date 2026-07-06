@@ -1,5 +1,5 @@
 ## Hi, I'm Joss
-> Helping people mae sense of data
+> Helping people make sense of data
 - Data Analytics Consultant at The Information Lab
 - Skills: Data Analytics, Data Viz, Tableau, PowerBI, Alteryx, SQL, R
 - Education: BSc Microbiology at University of Glasgow
@@ -22,7 +22,7 @@
 
 | Name | Description | Tools |
 | -- | -- | -- |
-| Test Project | I did some stuff | Tableau, Alteryx, Excel |
+| TBC | Exciting Analyses Inbound | Tableau, Alteryx, Excel |
 
 ---
 ### Tableau Visualisaitons
