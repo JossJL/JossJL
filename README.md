@@ -25,6 +25,6 @@
 | TBC | Exciting Analyses Inbound | Tableau, Alteryx, Excel |
 
 ---
-### Tableau Visualisaitons
+### Tableau Visualisations
 <a href= "https://public.tableau.com/app/profile/joss.lazenby/viz/BlackvsWhite-Outcomesfrom20000ChessMatches/BlackvsWhite"> <a href =https://public.tableau.com/app/profile/joss.lazenby/viz/NFLDataBowlRoutesRunbyReceivers/NFLDataBowlRoutesRunbyReceivers>
 <img width="25%" src="https://github.com/user-attachments/assets/a568b3df-c4ba-4a37-beb3-63b7683db2a3" /> <<img width="25%" src="https://github.com/user-attachments/assets/564909aa-1fd5-4fd7-895b-8c18a68971eb" />
